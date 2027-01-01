@@ -6,5 +6,6 @@
 - [privacy.md](./privacy.md): 개인정보 처리방침
 - [cookie.md](./cookie.md): 쿠키 정책
 - [returns.md](./returns.md): 교환·반품·취소 안내
+- [default-settings.json](./default-settings.json): 인스톨러 기본 설정
 
 > 표준약관 출처: 
